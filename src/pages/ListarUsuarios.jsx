@@ -10,25 +10,25 @@ export default function ListarUsuarios(){
   const [nombre, setNombre] = useState("");
   const [oficina, setOficina] = useState("");
   const [rol, setRol] = useState("");
-   const [codigo, setCodigo] = useState("");
+  const [codigo, setCodigo] = useState("");
   const [open, setOpen] = useState(false);
   const [abrir, setabrir] = useState(false);
 
 
 
 const OBTENERUSUARIOS = async () =>{
-  const url = await fetch("http://localhost/asistencia_db/Controlador/usuarioControlador.php");
+  const url = await fetch("https://thrush-finer-painfully.ngrok-free.app/asistencia_db/controlador/asistenciaControlador.php");
   const respuesta = await url.json();
 setUsuario(respuesta.Mensaje);
 };
 
 
 
- const INSERTAR = async (e) =>{
+const INSERTAR = async (e) =>{
   e.preventDefault();
 
   const metodo = "insertar"
-  const url = await fetch("http://localhost/asistencia_db/Controlador/usuarioControlador.php",
+  const url = await fetch("https://thrush-finer-painfully.ngrok-free.app/asistencia_db/controlador/asistenciaControlador.php",
     {
       method: "POST",
       headers:{
