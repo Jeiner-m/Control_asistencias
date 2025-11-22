@@ -35,7 +35,7 @@ export default function Login() {
 
     const metodo = "validar"; // método para identificar la acción en PHP
 
-      const url = await fetch("http://localhost/asistencia_db/Controlador/usuarioControlador.php", 
+      const url = await fetch("https://thrush-finer-painfully.ngrok-free.app/asistencia_db/controlador/usuarioControlador.php", 
       {
         method: "POST",
         headers: {

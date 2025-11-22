@@ -6,7 +6,7 @@ export default function ListarAsistnecias() {
 
 
 const obtenerAsistnecias = async () =>{
-  const url = await fetch("http://localhost/asistencia_db/Controlador/asistenciaControlador.php");
+  const url = await fetch("https://thrush-finer-painfully.ngrok-free.app/asistencia_db/controlador/asistenciaControlador.php");
   const respuesta = await url.json();
 setAsistnecias(respuesta.Mensaje);
 

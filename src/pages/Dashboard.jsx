@@ -5,7 +5,7 @@ const Unico = localStorage.getItem("codigo");
 
 export default function Dashboard() {
   const [usuario, setUsuario] = useState(null);
-       const [codigo, setCodigo] = useState(Unico);
+      const [codigo, setCodigo] = useState(Unico);
   const navigate = useNavigate();
 
 
@@ -28,10 +28,10 @@ export default function Dashboard() {
 
 
   const CERRAR = async (e) => {
- e.preventDefault();
+e.preventDefault();
 
     const metodo = "validar"; // método para identificar la acción en PHP
-    const url = await fetch("http://localhost/asistencia_db/Controlador/usuarioControlador.php", 
+    const url = await fetch("https://thrush-finer-painfully.ngrok-free.app/asistencia_db/controlador/usuarioControlador.php", 
       {
         method: "POST",
         headers: {
@@ -67,16 +67,16 @@ export default function Dashboard() {
             <a href="/Home">  <i className="icon">🏠</i> Inicio </a> 
             </li>
             <li>
-               <a href="/ListarUsuarios">   <i className="icon">👥</i> Gestión de Usuarios </a>
+              <a href="/ListarUsuarios">   <i className="icon">👥</i> Gestión de Usuarios </a>
             </li>
             <li>
               <a href="/ListarAsistencias">   <i className="icon">🕒</i> Registros de Asistencia </a>
             </li>
           <li>
-              <a href="/Reportes">  <i className="icon">📊</i> Gestión de Asistencia < /a> 
+              <a href="/Reportes">  <i className="icon">📊</i> Gestión de Asistencia </a>
             </li> 
             <li>
-             <button onClick={CERRAR} style={{ marginTop: "1rem" }}>
+            <button onClick={CERRAR} style={{ marginTop: "1rem" }}>
         Cerrar sesión
       </button>
             </li>
@@ -130,43 +130,5 @@ export default function Dashboard() {
   
   );
 }
-
-
-/*
-<div style={{ textAlign: "center", marginTop: "3rem" }}>
-      <div>
-        
-        <nav>
-         <h1>Panel de control</h1>
-      <h2> Hola, {usuario.nombre}</h2>
-       <p><strong>Oficina:</strong> {usuario.oficina}</p>
-
-
-      <button onClick={cerrarSesion} style={{ marginTop: "1rem" }}>
-        Cerrar sesión
-      </button>
-      </nav>
-      </div>
- 
-     
-     <aside>
-       <h2>Control de asistencia</h2>
-
-
-      <div>
-        <ul>
-          <li><a href="/Dashboard">Inicio</a></li>
-          <li><a href="/ListarUsuarios">Gestion de usuarios</a></li>
-          <li><a href="/ListarAsistencias">Gestion de asistencia</a></li>
-          <li><a href="/Reportes">Reportes</a></li>
-        </ul>
-      </div>
-
-     </aside>
-     
-
-   
-    </div>
-*/
 
 
